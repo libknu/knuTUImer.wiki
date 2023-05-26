@@ -1,3 +1,7 @@
+
+# Protocols for server client communication
+
+
 |      Feat     |   Request from client   |          ACK from server          |                            Remarks                            |
 |:-------------:|:-----------------------:|:---------------------------------:|:-------------------------------------------------------------:|
 | login         | login:(id),(passwd)     | SUCCESS/FAILED                    | Connection refused when there's no such user or wrong answer. |
