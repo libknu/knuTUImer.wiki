@@ -6,7 +6,7 @@
 |:-------------:|:-----------------------:|:---------------------------------:|:-------------------------------------------------------------:|
 | login         | login:(id),(passwd)     | SUCCESS/FAILED                    | Connection refused when there's no such user or wrong answer. |
 | sign in       | signin:(id),(passwd)    | SUCCESS/FAILED                    |                                                               |
-| group chat    | chat:(group),(content)  | chat:(from)(content)                    |                                       |
+| group chat    | chat:(group),(content)  | chat:(from),(content)                    |                                       |
 | joined groups | grouplist:              | grouplist:(group1),(group2)...    |                                                               |
 | group members | member:(group)          | member:(time),(user1),(user2),... |                                                               |
 | join a group  | join:(group)            | SUCCESS/FAILED                    |                                                               |
